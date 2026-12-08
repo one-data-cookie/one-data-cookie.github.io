@@ -5,7 +5,7 @@ category: data-coding
 tags: [learn]
 season: spring
 created: 2023-03-17
-updated: 2026-02-22
+updated: 2026-12-08
 sources: Misc
 ---
 
@@ -42,3 +42,4 @@ sources: Misc
 - [UTM](https://mac.getutm.app/): securely run operating systems on your Mac
 - [annoying technology](https://annoying.technology/): just annoying technology
 - [Top 100-starred repos on GitHub](https://github.com/EvanLi/Github-Ranking/blob/master/Top100/Top-100-stars.md): pretty clear from the name, hah
+- [Junior Guru](https://junior.guru/): pretty nice Czech web about starting in IT

@@ -5,7 +5,7 @@ category: data-coding
 tags: [how-to, idea]
 season: spring
 created: 2022-04-11
-updated: 2023-04-07
+updated: 2026-12-11
 sources: https://kevinquinn.fun/blog/personalize-your-development-environment-with-dotfiles/, https://missing.csail.mit.edu/2020/command-line/
 ---
 
@@ -22,6 +22,7 @@ They should be in their own folder, under version control, and symlinked into 
 ## Track dotfiles
 - Git repo, syncing via a [script](https://github.com/I-Dont-Remember/dotfiles/blob/master/link_dotfiles.sh) through [symlinks](https://linuxize.com/post/how-to-create-symbolic-links-in-linux-using-the-ln-command/) 
 - Some tool from [this list](https://dotfiles.github.io/), e.g. [Dotbot](https://github.com/anishathalye/dotbot)
+- [chezmoi](https://www.chezmoi.io/) keeps your dotfiles in Git and puts them in the right places on each machine
 
 ## Draw inspiration from others
 - Simply from [GitHub](https://github.com/search?o=desc&q=dotfiles&s=stars&type=Repositories) but you might be better off with [some navigation help](https://dotfiles.github.io/)

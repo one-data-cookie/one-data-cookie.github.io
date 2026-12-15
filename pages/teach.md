@@ -11,7 +11,7 @@ around this digital home of mine. When I [speak](/projects?category=speaking) or
 
 Yet, I’m also [**a teacher by profession**](/projects?category=teaching). And it only feels fair
 to expand the scope and start publishing more about education as well. As such, I've already
-[shared my story](https://docs.google.com/presentation/d/102q9YcA9-NbcMFPAymZiqbcYfqKHz8n_ivueR3iW-DA/edit)
+[shared my story](https://docs.google.com/presentation/d/1jDwzg997QkhH_lyybhhll2JoH-6JcR_yO9bqLxSFTac/edit)
 with colleagues and friends at Slido, and later even with the general public in an
 [interview for Hospodářské noviny](https://drive.google.com/file/d/1WGt20WOwUNY2tz5wxXOkEO6FvQLEoNfl/view?usp=sharing).
 

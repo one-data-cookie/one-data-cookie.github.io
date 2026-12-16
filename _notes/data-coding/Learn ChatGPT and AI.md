@@ -5,7 +5,7 @@ category: data-coding
 tags: [learn, chatgpt]
 season: summer
 created: 2023-03-10
-updated: 2026-10-30
+updated: 2026-12-16
 sources: Misc
 ---
 
@@ -211,7 +211,7 @@ This makes it more powerful and flexible, and allows it to achieve better perfor
 - [LINDAT Translation](https://lindat.mff.cuni.cz/services/translation/)
 
 ## Digital Craft
-- multiple, see below: create 3D models from images 
+- multiple, see below: create 3D models from images
 
 | name                                        | ai_model                                                       | has_prompt | free_multi-img | free_dwnld | ui      | quality | notes                                                                                |
 | ------------------------------------------- | -------------------------------------------------------------- | ---------- | -------------- | ---------- | ------- | ------- | ------------------------------------------------------------------------------------ |
@@ -224,6 +224,9 @@ This makes it more powerful and flexible, and allows it to achieve better perfor
 
 - [Zoo Design Studio](https://zoo.dev/): text-to-CAD for generating models for CAD
 - [LegoGPT](https://avalovelace1.github.io/LegoGPT/): generate physically stable and buildable LEGO® designs from text
+
+## Data
+- [nao](https://getnao.io): open-source agentic BI
 
 # Details
 ## Prompt Engineering
